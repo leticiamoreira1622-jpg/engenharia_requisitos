@@ -2,7 +2,7 @@
 
 O A Guide to the Business Analysis Body of Knowledge (BABOK® Guide), publicado pelo International Institute of Business Analysis (IIBA), é o padrão global reconhecido para a prática de análise de negócios. Atualmente se encontra-se na versão 3, o guia fornece um framework abrangente que descreve as habilidades, tarefas, técnicas e competências necessárias para que profissionais entreguem valor e resultados de negócio bem-sucedidos.
 
-A estrutura central presente no BABOK® fundamenta-se em seis Áreas de Conhecimento, 50 tarefas e 50 técnicas, além do=e haver o Modelo Conceitual Central de Análise de Negócios (BACCM™). O guia é essencial para candidatos às certificações globais da IIBA (ECBA, CCBA e CBAP) e serve como referência para organizações que buscam padronizar processos de análise, mitigar riscos em projetos e alinhar soluções às estratégias organizacionais. Estudos indicam que projetos que aderem às diretrizes do BABOK® apresentam uma taxa de sucesso 14% superior àqueles que não as utilizam.
+A estrutura central presente no BABOK® fundamenta-se em seis Áreas de Conhecimento, sendo 50 tarefas e 50 técnicas, além do=e haver o Modelo Conceitual Central de Análise de Negócios (BACCM™). O guia é essencial para candidatos às certificações globais da IIBA (ECBA, CCBA e CBAP) e serve como referência para organizações que buscam padronizar processos de análise, mitigar riscos em projetos e alinhar soluções às estratégias organizacionais. Estudos indicam que projetos que aderem às diretrizes do BABOK® apresentam uma taxa de sucesso 14% superior àqueles que não as utilizam.
 
 O Modelo Conceitual Central de Análise de Negócios (BACCM™)
 
