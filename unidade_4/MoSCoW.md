@@ -5,7 +5,7 @@
 
 ---
 
-### Objetivo
+### -Objetivo
 Auxiliar os grupos na priorização dos requisitos identificados durante o levantamento. Ao final, a equipe deverá classificar requisitos, justificar prioridades e definir um conjunto viável para a primeira entrega do sistema.
 
 ---
