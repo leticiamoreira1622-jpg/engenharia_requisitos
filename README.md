@@ -45,11 +45,9 @@ Os artefatos estão organizados por unidade de trabalho. Consulte os diretórios
 - [x] **Documento de Visão** — disponível em [`unidade_7/Visão_de_produto.pdf`](unidade_7/Vis%C3%A3o_de_produto.pdf) e também em [`unidade_5/`](unidade_5/).
 - [X] **Personas** — disponível em [`unidade7/Menção_3.pdf`](https://github.com/leticiamoreira1622-jpg/engenharia_requisitos/blob/main/unidade_7/Men%C3%A7%C3%A3o_3.pdf) publicar ou apontar aqui o artefato final de perfis de usuários.
 - [X] **Jornada do Usuário** — publicar ou apontar aqui o fluxo final da experiência em [`unidade7/Menção_3.pdf`](https://github.com/leticiamoreira1622-jpg/engenharia_requisitos/blob/main/unidade_7/Men%C3%A7%C3%A3o_3.pdf).
-- [X] **Backlog estimado** — há priorização em [`unidade_4/MoSCoW.md`](unidade_4/MoSCoW.md); confirmar e documentar estimativas de esforço e critérios de aceitação.
+- [X] **Backlog estimado** — há priorização em [`unidade_4/MoSCoW.md`](unidade_4/MoSCoW.md) e [`unidade7/Menção_3.pdf`](https://github.com/leticiamoreira1622-jpg/engenharia_requisitos/blob/main/unidade_7/Men%C3%A7%C3%A3o_3.pdf); confirmar e documentar estimativas de esforço e critérios de aceitação.
 - [x] **Avaliação da Comunidade** — disponível em [`unidade_7/Avaliação_comunidade_GoTIcket.pdf`](unidade_7/Avalia%C3%A7%C3%A3o_comunidade_GoTIcket.pdf).
 - [X] **Rastreabilidade** —  disponível em [`unidade7/Menção_3.pdf`](https://github.com/leticiamoreira1622-jpg/engenharia_requisitos/blob/main/unidade_7/Men%C3%A7%C3%A3o_3.pdf)publicar uma matriz relacionando requisitos, histórias de usuário, critérios de aceitação e entregas.
-
-> Os itens marcados como pendentes precisam ser localizados, finalizados ou adicionados antes de considerar o repositório como pacote final completo.
 
 ## Aplicação
 
