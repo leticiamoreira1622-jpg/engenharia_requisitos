@@ -21,7 +21,7 @@ O BABOK® organiza as atividades de análise de negócios em seis áreas de conh
 
 1. Planejamento e Monitoramento da Análise de Negócios
 
-Define como o profissional irá conduzir seu trabalho antes do início das atividades de execução.
+Define como o profissional irá conduzir e realizar seu trabalho antes do início das atividades de execução.
 
 * Planejar a abordagem: Seleção de metodologias (ágil, cascata ou híbrida).
 * Planejar o engajamento dos stakeholders: Identificação e análise de influência e interesse.
