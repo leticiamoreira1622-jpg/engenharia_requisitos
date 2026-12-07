@@ -38,7 +38,7 @@ Os artefatos estão organizados por unidade de trabalho. Consulte os diretórios
 | [`unidade_4/`](unidade_4/) | Priorização MoSCoW e material de apoio |
 | [`unidade_5/`](unidade_5/) | Documentação de requisitos, visão de produto e diagramas |
 | [`unidade_6/`](unidade_6/) | Diretório de unidade; materiais finais ainda precisam ser organizados |
-| [`unidade_7/`](unidade_7/) | [Documento da Unidade 7 no Google Docs](https://docs.google.com/document/d/15b1n4GN1OCrktT6jgjUJ8gndO2nkLoIH4aIjs1XF5Ok/edit?usp=sharing), visão de produto, avaliação da comunidade e outros documentos do projeto |
+| [`unidade_7/`](unidade_7/) | Visão de produto, avaliação da comunidade e outros documentos do projeto |
 
 ### Checklist dos entregáveis finais
 
