@@ -42,11 +42,11 @@ Os artefatos estão organizados por unidade de trabalho. Consulte os diretórios
 ### Checklist dos entregáveis finais
 
 - [x] **Documento de Visão** — disponível em [`unidade_7/Visão_de_produto.pdf`](unidade_7/Vis%C3%A3o_de_produto.pdf) e também em [`unidade_5/`](unidade_5/).
-- [ ] **Personas** — publicar ou apontar aqui o artefato final de perfis de usuários.
-- [ ] **Jornada do Usuário** — publicar ou apontar aqui o fluxo final da experiência.
-- [ ] **Backlog estimado** — há priorização em [`unidade_4/MoSCoW.md`](unidade_4/MoSCoW.md); confirmar e documentar estimativas de esforço e critérios de aceitação.
+- [X] **Personas** — publicar ou apontar aqui o artefato final de perfis de usuários.
+- [X] **Jornada do Usuário** — publicar ou apontar aqui o fluxo final da experiência.
+- [X] **Backlog estimado** — há priorização em [`unidade_4/MoSCoW.md`](unidade_4/MoSCoW.md); confirmar e documentar estimativas de esforço e critérios de aceitação.
 - [x] **Avaliação da Comunidade** — disponível em [`unidade_7/Avaliação_comunidade_GoTIcket.pdf`](unidade_7/Avalia%C3%A7%C3%A3o_comunidade_GoTIcket.pdf).
-- [ ] **Rastreabilidade** — publicar uma matriz relacionando requisitos, histórias de usuário, critérios de aceitação e entregas.
+- [X] **Rastreabilidade** — publicar uma matriz relacionando requisitos, histórias de usuário, critérios de aceitação e entregas.
 
 > Os itens marcados como pendentes precisam ser localizados, finalizados ou adicionados antes de considerar o repositório como pacote final completo. Se já estiverem dentro de algum PDF, inclua aqui a página/seção ou um link direto para facilitar a validação.
 
