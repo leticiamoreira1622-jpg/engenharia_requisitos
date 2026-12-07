@@ -5,7 +5,7 @@
 
 ---
 
-### -Objetivo
+### Objetivo
 Auxiliar os grupos na priorização dos requisitos identificados durante o levantamento. Ao final, a equipe deverá classificar requisitos, justificar prioridades e definir um conjunto viável para a primeira entrega do sistema.
 
 ---
@@ -72,7 +72,7 @@ São requisitos que a equipe decidiu não implementar nesta entrega. Podem ser c
 ---
 
 ### 7. Como aplicar a técnica MoSCoW
-1. **Passo 1 - Valor:** Quanto valor este requisito entrega ao usuário ou ao negócio?
+1. **Passo 1 - Valor:** Qual valor este requisito entrega ao usuário ou ao negócio?
 2. **Passo 2 - Necessidade:** O sistema consegue cumprir seu objetivo principal sem este requisito?
 3. **Passo 3 - Dependências:** Existem outros requisitos que dependem deste requisito?
 4. **Passo 4 - Riscos:** O que acontece se este requisito não for implementado agora?
