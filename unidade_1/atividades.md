@@ -1,4 +1,4 @@
-## Atividade prática de 
+## Atividade prática de Engenharia
 ### Quem irá utilizar o sistema?
 O sistema de controle de alunos será utilizado os funcionários da escola e os responsáveis legais dos alunos.
 ### Cite 3 requisitos funcionais (o que o sistema deverá fazer)
