@@ -23,7 +23,7 @@ A solução busca tornar a jornada de compra, validação e gestão de ingressos
 | Recurso | Acesso |
 | :--- | :--- |
 | Website / Aplicação | [GitHub - Page ](https://leticiamoreira1622-jpg.github.io/engenharia_requisitos/) |
-| Documentação | [Documentação]([Documentação (GitHub Pages)]|
+| Documentação | [Documentação](engenharia_requisitos/unidade_5/Engenharia de Requisitos - Menção 2.docx.pdf)|
 | Repositório | [GitHub — GoTicket](https://github.com/leticiamoreira1622-jpg/engenharia_requisitos) |
 
 ---
