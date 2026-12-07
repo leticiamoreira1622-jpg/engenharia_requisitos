@@ -1,49 +1,82 @@
 # GoTicket
 
-**Gestão de ingressos, eventos e experiência do público com agilidade e confiabilidade.**
+> **Gestão de ingressos, eventos e experiência do público com agilidade e confiabilidade.**
+
+O GoTicket é uma plataforma para aproximar organizadores de eventos e participantes, centralizando a divulgação e a gestão de eventos, a compra e o controle de ingressos.
+
+## Acesso rápido
+
+| Recurso | Link |
+|---|---|
+| Aplicação | [Abrir GoTicket no GitHub Pages](https://leticiamoreira1622-jpg.github.io/engenharia_requisitos/) |
+| Repositório | [Código-fonte e documentação](https://github.com/leticiamoreira1622-jpg/engenharia_requisitos) |
+| Documento de Visão | [Visão de produto (PDF)](unidade_7/Vis%C3%A3o_de_produto.pdf) |
+| Avaliação da Comunidade | [Formulário/avaliação (PDF)](unidade_7/Avalia%C3%A7%C3%A3o_comunidade_GoTIcket.pdf) |
+| Documentação consolidada | [Engenharia de Requisitos — Menção 2 (PDF)](unidade_5/Engenharia%20de%20Requisitos%20-%20Men%C3%A7%C3%A3o%202.docx.pdf) |
 
 ## Sobre o projeto
 
-O **GoTicket** é uma plataforma desenvolvida para centralizar e facilitar a organização de eventos, a venda e o controle de ingressos e a experiência dos participantes.
-
-A solução busca tornar a jornada de compra, validação e gestão de ingressos mais simples, transparente e segura, conectando organizadores e público em um único ambiente.
+A proposta é tornar mais simples e confiável a experiência de organizar eventos e participar deles, reunindo em um único ambiente as principais etapas da jornada: descoberta, compra, emissão, validação e gestão de ingressos.
 
 ### Objetivos
 
-* Facilitar o cadastro, a divulgação e a gestão de eventos;
-* Simplificar a compra, emissão e controle de ingressos;
-* Garantir segurança, confiabilidade e rastreabilidade nas operações;
-* Melhorar a experiência do usuário antes, durante e após o evento;
-* Manter a documentação de engenharia de requisitos clara, versionada e acessível.
+- Facilitar o cadastro, a divulgação e a gestão de eventos;
+- Simplificar a compra, a emissão e o controle de ingressos;
+- Promover uma experiência clara para organizadores e participantes;
+- Manter os requisitos e as decisões do projeto documentados e acessíveis.
 
----
+## Documentação do projeto
 
-## Acesso
+Os artefatos estão organizados por unidade de trabalho. Consulte os diretórios para ver os materiais e versões disponíveis:
 
-| Recurso | Acesso |
-| :--- | :--- |
-| Website / Aplicação | [GitHub - Page ](https://leticiamoreira1622-jpg.github.io/engenharia_requisitos/) |
-| Documentação | [Documentação](https://github.com/leticiamoreira1622-jpg/engenharia_requisitos/blob/main/unidade_5/Engenharia%20de%20Requisitos%20-%20Men%C3%A7%C3%A3o%202.docx.pdf)|
-| Repositório | [GitHub — GoTicket](https://github.com/leticiamoreira1622-jpg/engenharia_requisitos) |
+| Diretório | Conteúdo disponível |
+|---|---|
+| [`unidade_1/`](unidade_1/) | Atividades e mapa mental |
+| [`unidade_2/`](unidade_2/) | Atividades |
+| [`unidade_3/`](unidade_3/) | Relatório técnico e trabalho da clínica |
+| [`unidade_4/`](unidade_4/) | Priorização MoSCoW e material de apoio |
+| [`unidade_5/`](unidade_5/) | Documentação de requisitos, visão de produto e diagramas |
+| [`unidade_6/`](unidade_6/) | Diretório de unidade; materiais finais ainda precisam ser organizados |
+| [`unidade_7/`](unidade_7/) | Visão de produto, avaliação da comunidade e outros documentos do projeto |
 
----
+### Checklist dos entregáveis finais
 
-## Estrutura e documentação do projeto
+- [x] **Documento de Visão** — disponível em [`unidade_7/Visão_de_produto.pdf`](unidade_7/Vis%C3%A3o_de_produto.pdf) e também em [`unidade_5/`](unidade_5/).
+- [ ] **Personas** — publicar ou apontar aqui o artefato final de perfis de usuários.
+- [ ] **Jornada do Usuário** — publicar ou apontar aqui o fluxo final da experiência.
+- [ ] **Backlog estimado** — há priorização em [`unidade_4/MoSCoW.md`](unidade_4/MoSCoW.md); confirmar e documentar estimativas de esforço e critérios de aceitação.
+- [x] **Avaliação da Comunidade** — disponível em [`unidade_7/Avaliação_comunidade_GoTIcket.pdf`](unidade_7/Avalia%C3%A7%C3%A3o_comunidade_GoTIcket.pdf).
+- [ ] **Rastreabilidade** — publicar uma matriz relacionando requisitos, histórias de usuário, critérios de aceitação e entregas.
 
-A organização do repositório segue uma divisão clara entre documentação de engenharia de requisitos, artefatos de modelagem, prototipação e código/configurações:
+> Os itens marcados como pendentes precisam ser localizados, finalizados ou adicionados antes de considerar o repositório como pacote final completo. Se já estiverem dentro de algum PDF, inclua aqui a página/seção ou um link direto para facilitar a validação.
 
-* `docs/` — documentação de requisitos, elicitação, priorização, histórias de usuário e modelagem;
-* `prototipo/` *(ou pasta equivalente no repositório)* — protótipo navegável e fluxos de interface;
-* `[app/ ou src/]` — código-fonte da aplicação (`[definir stack frontend/backend]`);
-* `README.md` — visão geral do projeto, execução e padrões de contribuição.
+## Aplicação
 
----
-
-## Como começar
-
-### Documentação
-
-Para executar a documentação localmente (caso utilize MkDocs ou similar), instale as dependências do projeto:
+O projeto contém uma aplicação web estática com HTML, CSS e JavaScript. Para executá-la localmente, clone o repositório e abra `index.html` no navegador. Não há instrução de instalação de dependências Python neste repositório.
 
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/leticiamoreira1622-jpg/engenharia_requisitos.git
+cd engenharia_requisitos
+```
+
+A aplicação publicada também pode ser acessada pelo [GitHub Pages](https://leticiamoreira1622-jpg.github.io/engenharia_requisitos/).
+
+## Estrutura principal
+
+```text
+.
+├── index.html
+├── script.js
+├── style.css
+├── unidade_1/
+├── unidade_2/
+├── unidade_3/
+├── unidade_4/
+├── unidade_5/
+├── unidade_6/
+└── unidade_7/
+```
+
+## Licença
+
+Consulte o arquivo [`LICENSE`](LICENSE) para os termos de uso e distribuição.
