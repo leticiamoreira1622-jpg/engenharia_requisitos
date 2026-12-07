@@ -8,7 +8,7 @@
 
 ## 1. Análise do Problema
 
-A **Clínica Vida+ Saúde** enfrenta gargalos operacionais e perda de eficiência no processo de agendamento e atendimento ao paciente. 
+A **Clínica Vida+ Saúde** está enfrentando gargalos operacionais e perda de eficiência no processo de agendamento e atendimento ao paciente. 
 
 ### Principais Problemas Identificados
 * **Conflitos de Horários:** Múltiplas recepcionistas agendam consultas simultaneamente utilizando planilhas locais não sincronizadas, gerando duplicidade de horários para o mesmo médico.
