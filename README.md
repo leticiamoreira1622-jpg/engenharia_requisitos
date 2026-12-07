@@ -10,7 +10,7 @@ O GoTicket é uma plataforma para aproximar organizadores de eventos e participa
 |---|---|
 | Aplicação | [Abrir GoTicket no GitHub Pages](https://leticiamoreira1622-jpg.github.io/engenharia_requisitos/) |
 | Repositório | [Código-fonte e documentação](https://github.com/leticiamoreira1622-jpg/engenharia_requisitos) |
-| Documento da Unidade 7 (Google Docs) | [Abrir documento](https://docs.google.com/document/d/15b1n4GN1OCrktT6jgjUJ8gndO2nkLoIH4aIjs1XF5Ok/edit?usp=sharing) |
+| Documento da Unidade 7 | [Menção 3 (PDF)](unidade_7/Men%C3%A7%C3%A3o_3.pdf) |
 | Documento de Visão | [Visão de produto (PDF)](unidade_7/Vis%C3%A3o_de_produto.pdf) |
 | Avaliação da Comunidade | [Formulário/avaliação (PDF)](unidade_7/Avalia%C3%A7%C3%A3o_comunidade_GoTIcket.pdf) |
 | Documentação consolidada | [Engenharia de Requisitos — Menção 2 (PDF)](unidade_5/Engenharia%20de%20Requisitos%20-%20Men%C3%A7%C3%A3o%202.docx.pdf) |
@@ -38,7 +38,7 @@ Os artefatos estão organizados por unidade de trabalho. Consulte os diretórios
 | [`unidade_4/`](unidade_4/) | Priorização MoSCoW e material de apoio |
 | [`unidade_5/`](unidade_5/) | Documentação de requisitos, visão de produto e diagramas |
 | [`unidade_6/`](unidade_6/) | Diretório de unidade; materiais finais ainda precisam ser organizados |
-| [`unidade_7/`](unidade_7/) | Visão de produto, avaliação da comunidade e outros documentos do projeto |
+| [`unidade_7/`](unidade_7/) | Menção 3, visão de produto, avaliação da comunidade e outros documentos do projeto |
 
 ### Checklist dos entregáveis finais
 
@@ -49,7 +49,7 @@ Os artefatos estão organizados por unidade de trabalho. Consulte os diretórios
 - [x] **Avaliação da Comunidade** — disponível em [`unidade_7/Avaliação_comunidade_GoTIcket.pdf`](unidade_7/Avalia%C3%A7%C3%A3o_comunidade_GoTIcket.pdf).
 - [X] **Rastreabilidade** — publicar uma matriz relacionando requisitos, histórias de usuário, critérios de aceitação e entregas.
 
-> Os itens marcados como pendentes precisam ser localizados, finalizados ou adicionados antes de considerar o repositório como pacote final completo. Se já estiverem dentro de algum PDF ou do documento da Unidade 7, inclua aqui a página/seção ou um link direto para facilitar a validação.
+> Os itens marcados como pendentes precisam ser localizados, finalizados ou adicionados antes de considerar o repositório como pacote final completo.
 
 ## Aplicação
 
