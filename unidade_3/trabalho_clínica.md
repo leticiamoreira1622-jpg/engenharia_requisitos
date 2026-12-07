@@ -2,7 +2,7 @@
 
 **Instituição:** CEUB  
 **Disciplina:** Engenharia de Requisitos | **Tema:** Análise, Modelagem e Priorização de Requisitos  
-**Integrantes do Grupo:** João Miguel Andrade, Daniel de Medeiros, Lucas Alves e Letícia Moreira de Oliveira
+**Integrantes do Grupo:** João Miguel Andrade, Daniel de Medeiros, Lucas Alves de Oliveira e Letícia Moreira de Oliveira
 
 ---
 
